@@ -1,0 +1,13 @@
+Library/
+Temp/
+[Oo]bj/
+[Bb]uilds?/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+.vscode/
+.idea/
+*.sln
+*.csproj
+*.unitypackage
